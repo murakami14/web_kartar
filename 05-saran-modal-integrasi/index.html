@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kotak Saran &amp; Aspirasi Warga | Karang Taruna Desa Cisantana</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <main class="halaman-saran">
+    <div class="container-xl">
+      <div class="row g-4 align-items-start">
+
+        <div class="col-lg-6">
+          <section class="panel" aria-labelledby="judulPanelSaran">
+            <h2 class="panel-judul" id="judulPanelSaran">Kotak Saran &amp; Aspirasi Warga</h2>
+            <div class="panel-isi">
+
+              <span class="badge-layanan">Layanan &amp; Aspirasi Warga</span>
+              <h1 class="judul-halaman">Kotak Saran &amp; Aspirasi Warga</h1>
+              <p class="subjudul">Saluran ide, kritik, dan aspirasi pemuda serta warga untuk kemajuan Desa Cisantana</p>
+
+              <div class="card kartu-form">
+                <div class="card-body">
+
+                  <form id="formSaran" novalidate>
+      
+                      <div class="mb-3">
+                        <label for="nama" class="form-label">Nama Pengirim (Bisa Anonim)</label>
+                        <input type="text" class="form-control" id="nama" name="nama" maxlength="60"
+                               placeholder="Masukkan nama anda atau kosongkan" autocomplete="name">
+                      </div>
+      
+                      <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                          <label for="dusun" class="form-label">Pilih Dusun</label>
+                          <select class="form-select" id="dusun" name="dusun">
+                            <option value="">Pilih dusun</option>
+                            <option>Palutungan</option>
+                            <option>Malar Aman</option>
+                            <option>Ciputri</option>
+                            <option>Sukamanah</option>
+                            <option>Dano</option>
+                            <option>Cisantana</option>
+                          </select>
+                        </div>
+                        <div class="col-md-6">
+                          <label for="kategori" class="form-label">Kategori Aspirasi</label>
+                          <select class="form-select" id="kategori" name="kategori">
+                            <option value="">Pilih kategori</option>
+                            <option>Kegiatan Pemuda</option>
+                            <option>Olahraga</option>
+                            <option>Seni dan Budaya</option>
+                            <option>Pendidikan dan Pelatihan</option>
+                            <option>Sosial dan Lingkungan</option>
+                            <option>Fasilitas Desa</option>
+                            <option>Lainnya</option>
+                          </select>
+                        </div>
+                      </div>
+      
+                      <div class="mb-3">
+                        <label for="kontak" class="form-label">Nomor Kontak/Whatsapp (opsional)</label>
+                        <input type="tel" class="form-control" id="kontak" name="kontak" inputmode="tel"
+                               autocomplete="tel" aria-describedby="kontakFeedback">
+                        <div class="invalid-feedback" id="kontakFeedback"></div>
+                      </div>
+      
+                      <div class="mb-2">
+                        <label for="isi" class="form-label">Isi Aspirasi/Saran</label>
+                        <textarea class="form-control" id="isi" name="isi" rows="4" maxlength="600"
+                                  placeholder="Tuliskan saran, masukan, atau ide kegiatan di sini..."
+                                  aria-describedby="isiFeedback isiBantuan"></textarea>
+                        <div class="invalid-feedback" id="isiFeedback">Isi aspirasi tidak boleh kosong.</div>
+                      </div>
+      
+                      <p class="catatan" id="isiBantuan">Setiap aspirasi akan diteruskan ke pengurus bidang dan kepala dusun terkait</p>
+      
+                      <button type="submit" class="btn btn-wa w-100" id="btnKirim">Hubungi Via Whatsapp</button>
+                    </form>
+
+                </div>
+              </div>
+
+            </div>
+          </section>
+        </div>
+
+        <div class="col-lg-6">
+          <section class="panel" aria-labelledby="judulPanelModal">
+            <h2 class="panel-judul" id="judulPanelModal">Interactive Modals &amp; Overlays (Popup)</h2>
+            <div class="panel-isi">
+
+              <div class="row g-3" id="daftarBerita">
+            <div class="col-sm-6">
+              <article class="kartu-berita" data-teks="Isi lengkap berita akan ditampilkan di sini. Ganti teks ini dengan hasil rapat atau liputan kegiatan yang sebenarnya.">
+                <a href="#modalBerita" class="kartu-buka">
+                  <div class="foto-box">Foto</div>
+                  <h3 class="berita-judul">Musyawarah Kerja Karang Taruna &amp; Sosialisasi Program 2025</h3>
+                  <p class="berita-tgl">28 Februari 2025</p>
+                  <p class="berita-cuplikan">Musyawarah Kerja Karang Taruna....</p>
+                </a>
+                <div class="kartu-aksi">
+                  <button type="button" class="btn-bagikan">Bagikan</button>
+                  <button type="button" class="btn-tutup-kartu">Tutup</button>
+                </div>
+              </article>
+            </div>
+            <div class="col-sm-6">
+              <article class="kartu-berita" data-teks="Isi lengkap berita akan ditampilkan di sini. Ganti teks ini dengan hasil rapat atau liputan kegiatan yang sebenarnya.">
+                <a href="#modalBerita" class="kartu-buka">
+                  <div class="foto-box">Foto</div>
+                  <h3 class="berita-judul">Musyawarah Kerja Karang Taruna &amp; Sosialisasi Program 2025</h3>
+                  <p class="berita-tgl">28 Februari 2025</p>
+                  <p class="berita-cuplikan">Musyawarah Kerja Karang Taruna....</p>
+                </a>
+                <div class="kartu-aksi">
+                  <button type="button" class="btn-bagikan">Bagikan</button>
+                  <button type="button" class="btn-tutup-kartu">Tutup</button>
+                </div>
+              </article>
+            </div>
+            <div class="col-sm-6">
+              <article class="kartu-berita" data-teks="Isi lengkap berita akan ditampilkan di sini. Ganti teks ini dengan hasil rapat atau liputan kegiatan yang sebenarnya.">
+                <a href="#modalBerita" class="kartu-buka">
+                  <div class="foto-box">Foto</div>
+                  <h3 class="berita-judul">Musyawarah Kerja Karang Taruna &amp; Sosialisasi Program 2025</h3>
+                  <p class="berita-tgl">28 Februari 2025</p>
+                  <p class="berita-cuplikan">Musyawarah Kerja Karang Taruna....</p>
+                </a>
+                <div class="kartu-aksi">
+                  <button type="button" class="btn-bagikan">Bagikan</button>
+                  <button type="button" class="btn-tutup-kartu">Tutup</button>
+                </div>
+              </article>
+            </div>
+              </div>
+
+              <button type="button" class="btn-tampilkan d-none" id="btnTampilkan">Tampilkan kembali semua popup</button>
+
+            </div>
+          </section>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div class="modal fade" id="modalPopup" tabindex="-1" aria-labelledby="popupJudul" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content popup-konten popup-info">
+        <div class="modal-body text-center p-4 p-md-5">
+          <div class="popup-ikon" id="popupIkon" aria-hidden="true"></div>
+          <h2 class="popup-judul" id="popupJudul"></h2>
+          <p class="popup-pesan" id="popupPesan"></p>
+          <div class="d-flex flex-column flex-sm-row gap-2 justify-content-center mt-4">
+            <button type="button" class="btn btn-batal d-none" id="popupBatal" data-bs-dismiss="modal"></button>
+            <button type="button" class="btn btn-wa" id="popupUtama">Tutup</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalBerita" tabindex="-1" aria-labelledby="beritaJudul" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content berita-modal">
+        <div class="berita-modal-isi">
+          <div class="foto-box" id="beritaFoto">Foto</div>
+          <h2 class="berita-judul" id="beritaJudul"></h2>
+          <p class="berita-tgl" id="beritaTanggal"></p>
+          <p class="berita-teks" id="beritaTeks"></p>
+        </div>
+        <div class="kartu-aksi">
+          <button type="button" class="btn-bagikan" id="beritaBagikan">Bagikan</button>
+          <button type="button" class="btn-tutup-kartu" data-bs-dismiss="modal">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+          integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
