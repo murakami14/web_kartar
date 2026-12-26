@@ -83,7 +83,7 @@ body {
             rgba(16, 58, 34, 0.65),
             rgba(16, 58, 34, 0.20)
         ),
-        url("../FOTO/Banner.JPG");
+        url("img/banner.jpg");
 
     background-size: cover;
     background-position: center;
