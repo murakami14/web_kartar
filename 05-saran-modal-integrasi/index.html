@@ -16,6 +16,29 @@
 </head>
 <body>
 
+  <header class="topbar py-2 mb-4">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <div class="d-flex align-items-center gap-2">
+        <img src="../01-navbar-hero-footer/img/logo.png" alt="Logo Karang Taruna Komara Binangkit" class="logo-topbar">
+        <div>
+          <div class="brand-title small">KARANG TARUNA KOMARA BINANGKIT</div>
+          <div class="text-muted" style="font-size:0.78rem;">Desa Cisantana Periode 2024–2029</div>
+        </div>
+      </div>
+
+      <nav class="d-flex flex-wrap align-items-center gap-3" aria-label="Menu utama">
+        <a href="../01-navbar-hero-footer/" class="nav-link-custom">Beranda</a>
+        <a href="../02-profil-pengurus/struktur.html" class="nav-link-custom">Profile &amp; Struktur</a>
+        <a href="../03-proker-jadwal-galeri-berita/" class="nav-link-custom">Program Kerja</a>
+        <a href="../03-proker-jadwal-galeri-berita/" class="nav-link-custom">Galeri</a>
+        <a href="../03-proker-jadwal-galeri-berita/" class="nav-link-custom">Berita</a>
+        <a href="./" class="nav-link-custom active" aria-current="page">Kontak</a>
+        <a href="../04-umkm-form-anggota/" class="btn-daftar">Daftar Anggota</a>
+      </nav>
+    </div>
+  </header>
+
+
   <main class="halaman-saran">
     <div class="container-xl">
       <div class="row g-4 align-items-start">
@@ -33,13 +56,13 @@
                 <div class="card-body">
 
                   <form id="formSaran" novalidate>
-      
+
                       <div class="mb-3">
                         <label for="nama" class="form-label">Nama Pengirim (Bisa Anonim)</label>
                         <input type="text" class="form-control" id="nama" name="nama" maxlength="60"
                                placeholder="Masukkan nama anda atau kosongkan" autocomplete="name">
                       </div>
-      
+
                       <div class="row g-3 mb-3">
                         <div class="col-md-6">
                           <label for="dusun" class="form-label">Pilih Dusun</label>
@@ -67,14 +90,14 @@
                           </select>
                         </div>
                       </div>
-      
+
                       <div class="mb-3">
                         <label for="kontak" class="form-label">Nomor Kontak/Whatsapp (opsional)</label>
                         <input type="tel" class="form-control" id="kontak" name="kontak" inputmode="tel"
                                autocomplete="tel" aria-describedby="kontakFeedback">
                         <div class="invalid-feedback" id="kontakFeedback"></div>
                       </div>
-      
+
                       <div class="mb-2">
                         <label for="isi" class="form-label">Isi Aspirasi/Saran</label>
                         <textarea class="form-control" id="isi" name="isi" rows="4" maxlength="600"
