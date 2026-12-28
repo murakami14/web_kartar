@@ -6,12 +6,13 @@ $(document).ready(function () {
     $("#btnDaftarAnggota").attr("href", URL_BAGIAN_KAMU);
 
     $.getJSON(API_URL, function (data) {
+        console.log("Data dari API:", data);
         semuaPengurus = data;
         $("#loading").addClass("d-none");
         $("#bagan-area").removeClass("d-none");
         renderBagan(semuaPengurus, "all");
-    }).fail(function () {
-        $("#loading").text("Gagal memuat data API. Cek kembali URL /exec dan akses Anyone.");
+    }).fail(function (jqxhr, textStatus, error) {
+        $("#loading").text("Gagal memuat API: " + textStatus + " (" + error + ")");
     });
 
     $(".filter-btn").on("click", function () {
