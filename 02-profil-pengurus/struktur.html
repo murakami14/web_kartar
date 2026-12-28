@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil & Struktur - Karang Taruna Komara Binangkit</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="struktur.css">
+</head>
+
+<body>
+    <header class="topbar py-2 mb-4">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <div class="d-flex align-items-center gap-2">
+                <img src="Logo-kartar.png" alt="Logo Karang Taruna Komara Binangkit" class="logo-topbar">
+                <div>
+                    <div class="brand-title small">KARANG TARUNA KOMARA BINANGKIT</div>
+                    <div class="text-muted" style="font-size:0.78rem;">Desa Cisantana Periode 2024–2029</div>
+                </div>
+            </div>
+
+            <nav class="d-flex flex-wrap align-items-center gap-3">
+                <a href="../index.html" class="nav-link-custom">Beranda</a>
+                <a href="struktur.html" class="nav-link-custom active">Profile &amp; Struktur</a>
+                <a href="../03-proker-jadwal-galeri-berita/proker.html" class="nav-link-custom">Program Kerja</a>
+                <a href="../03-proker-jadwal-galeri-berita/galeri.html" class="nav-link-custom">Galeri</a>
+                <a href="../03-proker-jadwal-galeri-berita/berita.html" class="nav-link-custom">Berita</a>
+                <a href="../05-saran-modal-integrasi/kontak.html" class="nav-link-custom">Kontak</a>
+                <a href="struktur.html" id="btnDaftarAnggota" class="btn-daftar">Daftar Anggota</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container pb-5">
+        <div class="text-center mb-4">
+            <h1 class="h3 page-title mb-1">PROFIL &amp; STRUKTUR ORGANISASI</h1>
+            <p class="text-muted small mb-0">
+                Mengenal Lebih Dekat Karang Taruna Komara Binangkit Desa Cisantana
+            </p>
+        </div>
+
+        <div class="row g-3 mb-4">
+            <div class="col-md-6">
+                <div class="card-mockup p-4 h-100">
+                    <h2 class="h6 fw-bold mb-2" style="color:var(--hijau-utama);">Sejarah &amp; Fokus Kepengurusan</h2>
+                    <p class="small text-muted mb-0">
+                        <strong>Musyawarah 27 Februari 2025:</strong> Fokus pada pengembangan potensi pemuda, olahraga,
+                        UMKM, serta media desa.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card-mockup p-4 h-100">
+                    <h2 class="h6 fw-bold mb-2" style="color:var(--hijau-utama);">Filosofi &amp; Makna Lambang</h2>
+                    <div class="d-flex align-items-start gap-3">
+                        <img src="Logo-kartar.png" alt="Lambang 7 Kuntum Teratai" class="logo-filosofi">
+                        <div>
+                            <p class="small text-muted mb-1">
+                                <strong>7 Kuntum Teratai:</strong> Taat, Tanggap, Tanggon, Tandas, Tangkas, Terampil,
+                                Tulus.
+                            </p>
+                            <p class="small text-muted mb-0">
+                                <strong>Adhitya Karya Mahatva Yodha:</strong> Pejuang berkepribadian, berpengetahuan,
+                                terampil &amp; berkarya.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="panel-struktur p-4" id="daftar-struktur">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                <div>
+                    <h2 class="h6 fw-bold mb-0" style="color:var(--hijau-utama);">Struktur Kepengurusan</h2>
+                    <small class="text-muted">Klik kotak pengurus untuk melihat detail</small>
+                </div>
+                <div class="btn-group btn-group-sm" role="group">
+                    <button type="button" class="btn btn-success filter-btn active" data-filter="all"
+                        style="background-color:var(--hijau-utama);border-color:var(--hijau-utama);">Semua</button>
+                    <button type="button" class="btn btn-outline-success filter-btn" data-filter="bph">BPH</button>
+                    <button type="button" class="btn btn-outline-success filter-btn"
+                        data-filter="bidang">Bidang</button>
+                </div>
+            </div>
+
+            <div id="loading" class="text-center py-4 text-muted small">Memuat data struktur...</div>
+
+            <div id="bagan-area" class="d-none">
+                <div id="level-1" class="level-row"></div>
+                <div id="level-2" class="level-row"></div>
+                <div id="level-3" class="level-row"></div>
+                <div id="level-4" class="level-row"></div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="modalPengurus" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold" id="modalJabatan" style="color:var(--hijau-utama);">Jabatan</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center pt-2 pb-4">
+                    <div class="icon-avatar" style="width:68px;height:68px;font-size:2rem;background:#f2e7d2;">
+                        <i id="modalIcon" class="bi bi-person-circle"></i>
+                    </div>
+                    <h4 class="fw-bold mb-1" id="modalNama">Nama</h4>
+                    <p class="text-muted small mb-3" id="modalDusun">Dusun</p>
+                    <div class="text-start p-3 rounded-3 small" style="background:#f6f3ea;" id="modalTupoksi">Tupoksi
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="struktur.js"></script>
+</body>
+
+</html>
