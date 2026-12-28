@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran Anggota</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <main class="container py-4">
+  <header class="text-center mb-5">
+    <h1>Pendaftaran Anggota</h1>
+    <p class="fs-5">Pendaftaran resmi anggota Karang Taruna Komara Binangkit</p>
+  </header>
+
+  <h2 class="h6 text-uppercase mb-3">Formulir Pendaftaran Anggota Baru</h2>
+  <div class="row g-4 align-items-start">
+    <div class="col-lg-7">
+      <form id="form" class="kotak row g-3 m-0">
+        <h3 class="h6 col-12">Pendaftaran Anggota Karang Taruna Komara Binangkit</h3>
+
+        <div class="col-md-6">
+          <label for="nama">Nama Lengkap</label>
+          <input class="form-control" id="nama" name="nama" placeholder="Nama lengkap sesuai KTP" required>
+        </div>
+
+        <div class="col-md-6">
+          <label for="nik">NIK/No. KTP</label>
+          <input class="form-control" id="nik" name="nik" placeholder="3208..." inputmode="numeric" pattern="\d{16}" maxlength="16" title="NIK harus 16 angka" required>
+        </div>
+
+        <div class="col-12">
+          <label for="dusun">Dusun Asal</label>
+          <select class="form-select" id="dusun" name="dusun" required>
+            <option value="">Pilih dusun</option>
+            <option>IP3 Palutungan</option>
+            <option>IPAMA Malar Aman</option>
+            <option>IPCI Ciputri</option>
+            <option>Dano</option>
+            <option>Sukamanah</option>
+            <option>Cisantana</option>
+          </select>
+        </div>
+
+        <div class="col-md-6">
+          <label for="wa">Nomor WhatsApp Aktif</label>
+          <input class="form-control" id="wa" name="wa" type="tel" placeholder="08..." pattern="08\d{8,12}" title="Diawali 08, total 10-14 angka" required>
+        </div>
+
+        <div class="col-md-6">
+          <label for="lahir">Tanggal Lahir</label>
+          <input class="form-control" id="lahir" name="lahir" type="date" required>
+        </div>
+
+        <fieldset class="col-12">
+          <legend>Minat/Bidang Utama</legend>
+          <div id="minat" class="d-flex flex-wrap gap-3 small"></div>
+        </fieldset>
+
+        <div class="col-12 form-check ms-2 small">
+          <input class="form-check-input" type="checkbox" id="setuju" required>
+          <label class="form-check-label" for="setuju">Saya menyatakan bersedia memenuhi melaksanakan AD/ART Karang Taruna Desa Cisantana</label>
+        </div>
+
+        <div class="col-12 text-center">
+          <button class="btn btn-wa w-75" id="tombol">Daftar & Hubungi via WhatsApp</button>
+          <p id="status" class="mt-2 mb-0" role="status"></p>
+        </div>
+      </form>
+    </div>
+    <aside class="col-lg-5">
+      <div class="kotak">
+        <h3 class="h6">Alur Pendaftaran Validasi Data</h3>
+        <ol class="small">
+          <li>Isi data lengkap sesuai ketentuan AD/ART</li>
+          <li>Validasi oleh Koordinator Wilayah (Korwil) Dusun</li>
+          <li>Verifikasi Sekretariat Penerbitan Kartu Anggota</li>
+        </ol>
+        <hr>
+      </div>
+    </aside>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

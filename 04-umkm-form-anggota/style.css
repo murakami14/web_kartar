@@ -1,0 +1,19 @@
+body { background: #f8f4ed; color: #0f4d1c; }
+
+header h1 { font-weight: 800; }
+
+.kotak { background: #fff; border-radius: 10px; padding: 1.25rem; }
+.kotak h3 { font-weight: 700; }
+
+#form label,
+#form legend { font-size: .85rem; font-weight: 700; }
+#form .form-control,
+#form .form-select,
+#form .form-check-input { border-color: #4d7c57; }
+
+aside h2,
+aside h3 { font-weight: 700; }
+
+#tombol { background: #cf5a34; color: #fff; font-weight: 700; }
+#tombol:hover,
+#tombol:focus { background: #b44a27; color: #fff; }
