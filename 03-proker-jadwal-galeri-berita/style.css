@@ -1,0 +1,187 @@
+body {
+  background-color: #F6F0E4;
+  color: #1f2d21;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* BAGIAN PROGRAM */
+.program {
+  background-color: #F6F0E4;
+  padding: 40px 0;
+}
+
+.program h1, .galeri h1 {
+  color: #164720;
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.program h2 {
+  color: #164720;
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+/* TOMBOL  */
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 30px;
+}
+
+.btn-filter {
+  background-color: #EFE3CE;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-filter.aktif {
+  background-color: #164720;
+  color: white;
+}
+
+/* DUA KOLOM */
+.kolom {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.kiri, .kanan {
+  flex: 1;
+  min-width: 280px;
+}
+
+/* KARTU PROGRAM & AGENDA */
+.kartu-program, .kartu-agenda {
+  background-color: white;
+  padding: 14px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.foto-prog {
+  width: 100px;
+  height: 90px;
+  background-color: #164720;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.foto-agenda {
+  width: 55px;
+  height: 55px;
+  background-color: #164720;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.teks-agenda {
+  flex: 1;
+}
+
+.kartu-program h3, .kartu-agenda h3 {
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.kartu-program p, .kartu-agenda p {
+  font-size: 12px;
+  color: #555;
+}
+.label {
+  background-color: #CB6635;
+  color: white;
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 15px;
+  white-space: nowrap;
+}
+/* BAGIAN GALERI */
+.galeri {
+  background-color: white;
+  padding: 40px 0;
+}
+
+.galeri h2 {
+  color: #164720;
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+/* Kiri: 2 Foto Besar */
+.galeri-besar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.galeri-besar img {
+  width: 100%;
+  height: 360px;
+  background-color: #164720;
+  border-radius: 12px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+/* Kanan: 4 Kartu Kecil */
+.galeri-kecil {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.kartu-galeri {
+  background-color: #F6F0E4;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.bungkus-foto {
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.bungkus-foto img {
+  width: 100%;
+  height: 95px;
+  background-color: #164720;
+  border-radius: 8px;
+  object-fit: cover;
+  display: block;
+  cursor: pointer;
+}
+
+.label-atas {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+}
+
+.kartu-galeri h4 {
+  font-size: 12px;
+  color: #1f2d21;
+  margin-bottom: 4px;
+}
+
+.kartu-galeri p {
+  font-size: 10px;
+  color: #555;
+}
+
