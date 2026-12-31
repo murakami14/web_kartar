@@ -1,5 +1,5 @@
 const API_URL = "https://script.google.com/macros/s/AKfycbxX0jmTU_6aQyvRMIBro9LjOnTPv62AO-lh6QEHBwK3UyDb9tMTKGUe50-xVy71mi20Jw/exec";
-const NOMOR_ADMIN = "0895387306655";
+const NOMOR_ADMIN = "085323150772";
 
 ["Olahraga Bola Voli","Ekonomi Kreatif & UMKM","Seni Budaya","Sosial & Lingkungan","Media & Publikasi"]
 .forEach((m, i) => {
