@@ -1,5 +1,5 @@
 const API_URL = "https://script.google.com/macros/s/AKfycbzFTIl5cGk7UwyTIzo-vjPrxetj34mSbAUK8AYAlAJvLkVniZVBdlu3-vtSe-jCOmo/exec";
-const URL_BAGIAN_KAMU = "struktur.html";
+const URL_BAGIAN_KAMU = "../04-umkm-form-anggota/";
 let semuaPengurus = [];
 
 $(document).ready(function () {
