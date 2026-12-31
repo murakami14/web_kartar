@@ -1,7 +1,7 @@
 $(function () {
   'use strict';
 
-  const NOMOR_WA_ADMIN = '62XXXXXXXXXX';
+  const NOMOR_WA_ADMIN = '085323150772';
   const MIN_KARAKTER_ISI = 10;
 
   const $form = $('#formSaran');
