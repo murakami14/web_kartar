@@ -14,3 +14,41 @@ semuaTombol.forEach(function(tombol) {
     tombol.style.boxShadow = 'none';
   });
 });
+
+$(function () {
+  $('.btn-filter').on('click', function () {
+    const kategori = $(this).data('filter');
+    $('.btn-filter').removeClass('aktif');
+    $(this).addClass('aktif');
+    $('.item').each(function () {
+      const cocok = kategori === 'semua' || $(this).data('kategori') === kategori;
+      $(this).stop(true, true)[cocok ? 'fadeIn' : 'fadeOut'](200);
+    });
+  });
+});
+
+$(function () {
+  const modal = new bootstrap.Modal('#modalBerita');
+
+  function tampilkan(foto, alt, judul, info, label) {
+    $('#beritaFoto').attr({ src: foto, alt: alt });
+    $('#beritaJudul').text(judul);
+    $('#beritaInfo').text(info).toggle(!!info);
+    $('#beritaLabel').text(label);
+    $('#beritaLabelWrap').toggle(!!label);
+    modal.show();
+  }
+
+  $('.kartu-galeri').attr({ tabindex: 0, role: 'button' }).css('cursor', 'pointer')
+    .on('click keydown', function (e) {
+      if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      const $k = $(this), judul = $k.find('h4').text().trim();
+      tampilkan($k.find('img').attr('src'), judul, judul,
+                $k.find('p').text().trim(), $k.find('.label').text().trim());
+    });
+
+  $('.galeri-besar img').on('click', function () {
+    tampilkan($(this).attr('src'), 'Foto dokumentasi kegiatan', 'Galeri Dokumentasi', '', '');
+  });
+});
