@@ -1,7 +1,12 @@
+html { scroll-behavior: smooth; }
+
 body {
   background-color: #F6F0E4;
   color: #1f2d21;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
+
+h1, h2, h3, h4 { font-weight: 700; }
 
 .container {
   width: 90%;
@@ -9,7 +14,6 @@ body {
   margin: auto;
 }
 
-/* BAGIAN PROGRAM */
 .program {
   background-color: #F6F0E4;
   padding: 40px 0;
@@ -27,7 +31,6 @@ body {
   margin-bottom: 14px;
 }
 
-/* TOMBOL  */
 .filter {
   display: flex;
   flex-wrap: wrap;
@@ -49,7 +52,6 @@ body {
   color: white;
 }
 
-/* DUA KOLOM */
 .kolom {
   display: flex;
   gap: 25px;
@@ -61,7 +63,6 @@ body {
   min-width: 280px;
 }
 
-/* KARTU PROGRAM & AGENDA */
 .kartu-program, .kartu-agenda {
   background-color: white;
   padding: 14px;
@@ -112,7 +113,6 @@ body {
   border-radius: 15px;
   white-space: nowrap;
 }
-/* BAGIAN GALERI */
 .galeri {
   background-color: white;
   padding: 40px 0;
@@ -124,7 +124,6 @@ body {
   margin-bottom: 14px;
 }
 
-/* Kiri: 2 Foto Besar */
 .galeri-besar {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -140,7 +139,6 @@ body {
   cursor: pointer;
 }
 
-/* Kanan: 4 Kartu Kecil */
 .galeri-kecil {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -185,3 +183,116 @@ body {
   color: #555;
 }
 
+.topbar {
+  --nav-hijau: #1f5c34;
+  --nav-hijau-gelap: #164427;
+  --nav-teks: #222a24;
+  background-color: #e9e4d4;
+  border-bottom: 1px solid #e6dfd1;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.logo-topbar { width: 44px; height: 44px; object-fit: contain; flex-shrink: 0; }
+
+.brand-title { color: var(--nav-hijau); font-weight: 800; letter-spacing: 0.02em; line-height: 1.15; }
+
+.nav-link-custom {
+  color: var(--nav-teks);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 0.35rem 0.4rem;
+}
+
+.nav-link-custom:hover,
+.nav-link-custom.active { color: var(--nav-hijau); font-weight: 700; }
+
+.btn-daftar {
+  background-color: var(--nav-hijau);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.4rem 1.05rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: none;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-daftar:hover { background-color: var(--nav-hijau-gelap); color: #fff; }
+
+.footer-kartar {
+  background-color: #e9e4d4;
+  color: #222a24;
+  border-top: 1px solid #e6dfd1;
+  margin-top: 2.5rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.footer-kartar .footer-isi {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px 30px;
+  padding-top: 40px;
+  padding-bottom: 32px;
+}
+
+.footer-kartar h5 {
+  color: #1f5c34;
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin: 0 0 0.35rem;
+}
+
+.footer-kartar p,
+.footer-kartar small {
+  color: #4a5a4e;
+  font-size: 0.82rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.footer-tautan {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-content: flex-start;
+}
+
+.footer-tautan a {
+  background-color: #1f5c34;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.4rem 1.05rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  height: fit-content;
+}
+
+.footer-tautan a:hover { background-color: #164427; color: #fff; }
+
+.footer-hak {
+  border-top: 1px solid rgba(31, 92, 52, 0.2);
+  text-align: center;
+  padding: 16px 12px;
+  font-size: 0.78rem;
+  color: #4a5a4e;
+}
+
+.footer-kartar { margin-top: 0; }
+
+.modal-foto { width: 100%; max-height: 340px; object-fit: cover; display: block; }
+
+.btn-tutup-popup {
+  background-color: #CB6635;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.4rem 1.2rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.btn-tutup-popup:hover { background-color: #b44a27; }
